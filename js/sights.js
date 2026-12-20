@@ -170,6 +170,7 @@ var SIGHTS = {
       "stehen rund 150 original versetzte Häuser, Höfe und Werkstätten aus ganz Schweden und zeigen das Leben vom Mittelalter bis " +
       "ins 20. Jahrhundert. Dazu gehört ein Tierpark mit nordischen Tieren wie Elch, Braunbär, Wolf und Luchs. " +
       "Im Winter liegt das Gelände oft unter Schnee – ein ruhiger Kontrast zur Stadt und gut mit dem Vasa-Museum zu kombinieren.",
+    note: "Optional: nur einplanen, wenn nach Vasa-Museum und Moderna Museet noch Zeit und Lust bleiben.",
     facts: [
       ["Lage", "Insel Djurgården (Straßenbahn 7 oder Bus 67)"],
       ["Besonderheit", "Ältestes Freilichtmuseum der Welt, Tierpark mit nordischen Tieren"],
