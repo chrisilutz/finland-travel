@@ -159,6 +159,27 @@ var SIGHTS = {
     ]
   },
 
+  "skansen": {
+    title: "Skansen Freilichtmuseum",
+    tag: "Museum",
+    coords: [59.3270, 18.1030],
+    wiki: "en:Skansen",
+    maps: "https://maps.google.com/?q=Skansen+Stockholm",
+    summary:
+      "Skansen auf Djurgården ist das älteste Freilichtmuseum der Welt, 1891 gegründet. Auf einem Hügel mitten in der Stadt " +
+      "stehen rund 150 original versetzte Häuser, Höfe und Werkstätten aus ganz Schweden und zeigen das Leben vom Mittelalter bis " +
+      "ins 20. Jahrhundert. Dazu gehört ein Tierpark mit nordischen Tieren wie Elch, Braunbär, Wolf und Luchs. " +
+      "Im Winter liegt das Gelände oft unter Schnee – ein ruhiger Kontrast zur Stadt und gut mit dem Vasa-Museum zu kombinieren.",
+    facts: [
+      ["Lage", "Insel Djurgården (Straßenbahn 7 oder Bus 67)"],
+      ["Besonderheit", "Ältestes Freilichtmuseum der Welt, Tierpark mit nordischen Tieren"],
+      ["Tipp", "Öffnungszeiten und Eintritt im Winter vorab prüfen"]
+    ],
+    links: [
+      { label: "Skansen", note: "skansen.se", url: "https://www.skansen.se/en/" }
+    ]
+  },
+
   "stockholms-stadsmuseum": {
     title: "Stockholms Stadsmuseum",
     tag: "Geschichte",
